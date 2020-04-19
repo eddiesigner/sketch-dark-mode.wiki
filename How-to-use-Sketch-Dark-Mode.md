@@ -8,7 +8,7 @@ It is very important that you assign a unique name to each color and that the co
 
 ### 2. Create a color palette for the dark mode version
 
-Head to _Plugins_ > _Sketch Dark Mode_ > _Create Palete..._ or press <kbd>Shift</kbd> + <kbd>Cmd</kbd> + <kbd>P</kbd>
+Head to _Plugins_ > _Sketch Dark Mode_ > _Create Palette..._ or press <kbd>Shift</kbd> + <kbd>Cmd</kbd> + <kbd>P</kbd>
 
 If you followed step one, you'll see a window where you can assign a color to each preset, these colors will be the palette for the dark mode version of your design.
 

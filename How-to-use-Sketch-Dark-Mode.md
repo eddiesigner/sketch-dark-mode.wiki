@@ -14,6 +14,8 @@ If you followed step one, you'll see a window where you can assign a color to ea
 
 ![](https://res.cloudinary.com/edev/image/upload/v1587293802/sketch-dark-mode/Screenshot_2020-04-19_at_12.56.21.png)
 
+Save the palette.
+
 ### 3. Generate the dark mode version of your page (or artboard)
 
 When you finish creating the palette you can generate the dark version of your design!

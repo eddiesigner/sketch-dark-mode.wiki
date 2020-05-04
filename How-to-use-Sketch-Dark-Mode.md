@@ -18,7 +18,8 @@ Save the palette.
 
 ### 3. Generate the dark mode version of your page (or artboard)
 
-When you finish creating the palette you can generate the dark version of your design! You have two options:
+When you finish creating the palette you can generate the dark version of your design!
+You have two options:
 
 #### Generate the dark mode version of your current page
 

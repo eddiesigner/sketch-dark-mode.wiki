@@ -2,7 +2,7 @@ This plugin is very easy to use, just follow the next steps to get optimal resul
 
 ### 1. Add color presets to your document
 
-It is very important that you assign a unique name to each color and that the components of your document use those colors. More info about color presets here: https://www.sketch.com/docs/styling/#presets
+It is very important that you assign an unique name to each color and that the components of your document use those colors. More info about color presets here: https://www.sketch.com/docs/styling/#presets
 
 ![](https://res.cloudinary.com/edev/image/upload/v1587293216/sketch-dark-mode/Screenshot_2020-04-19_at_12.45.38.png)
 

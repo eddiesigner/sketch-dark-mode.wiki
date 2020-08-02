@@ -37,7 +37,7 @@ Head to _Plugins_ > _Sketch Dark Mode_ > _Create Dark Mode Artboard_ or press <k
 
 Done 🎉!
 
-### Tips and tricks
+# Tips and tricks
 
 ##### Skip layers
 

@@ -18,7 +18,7 @@ It is important that you use the colors you previously defined in the layers of 
 
 ## 3. Create a color palette for the dark mode version
 
-Head to _Plugins_ > _Sketch Dark Mode_ > _Manage Palette..._ or press <kbd>Shift</kbd> + <kbd>Cmd</kbd> + <kbd>P</kbd>
+Head to _Plugins_ > _Sketch Dark Mode_ > _Manage Palette..._ or press <kbd>^</kbd> + <kbd>Cmd</kbd> + <kbd>P</kbd>
 
 If you followed step one correctly, you'll see a window where you can assign a color value to each variable/preset, the colors on the right side will be part of the palette for the dark mode version of your design.
 
@@ -35,10 +35,10 @@ You have two options to do so:
 
 #### Generate the dark mode version of your current page
 
-Head to _Plugins_ > _Sketch Dark Mode_ > _Generate Dark Mode for Selected Page_ or press <kbd>Shift</kbd> + <kbd>Cmd</kbd> + <kbd>D</kbd>
+Head to _Plugins_ > _Sketch Dark Mode_ > _Generate Dark Mode for Selected Page_ or press <kbd>^</kbd> + <kbd>Cmd</kbd> + <kbd>D</kbd>
 
 #### Generate the dark mode version of selected artboards
-Head to _Plugins_ > _Sketch Dark Mode_ > _Generate Dark Mode for Selected Artboards_ or press <kbd>Shift</kbd> + <kbd>Cmd</kbd> + <kbd>B</kbd>
+Head to _Plugins_ > _Sketch Dark Mode_ > _Generate Dark Mode for Selected Artboards_ or press <kbd>^</kbd> + <kbd>Cmd</kbd> + <kbd>B</kbd>
 
 Done 🎉!
 

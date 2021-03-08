@@ -14,7 +14,7 @@ Add [Color Presets](https://www.sketch.com/docs/styling/#presets) to your docume
 
 ## 2. Use your colors in the layers of your document
 
-It is important that you use the colors you previously defined in the layers of your document since the plugin will not take into account colors other than Color Variables or Color Assets.
+It is important that the layers of your document actually use the colors you previously defined since the plugin will not take into account colors other than Color Variables or Color Assets.
 
 ## 3. Create a color palette for the dark mode version
 
